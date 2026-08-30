@@ -1,0 +1,8 @@
+{
+  "name": "Student Quiz",
+  "description": "An interactive educational quiz and puzzle app for students offering class-specific quizzes, Google Search grounded AI learning, brain challenges, and performance review.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
