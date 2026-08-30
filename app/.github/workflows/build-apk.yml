@@ -149,7 +149,7 @@ jobs:
             echo "Release URL: $RELEASE_URL"
             echo "### GitHub Release Successful!" >> $GITHUB_STEP_SUMMARY
             echo "- **Release Tag**: $TAG_NAME" >> $GITHUB_STEP_SUMMARY
-            echo- "- **Release URL**: $RELEASE_URL" >> $GITHUB_STEP_SUMMARY
+            echo "- **Release URL**: $RELEASE_URL" >> $GITHUB_STEP_SUMMARY
             echo "- **Asset Filename**: $ASSET_NAME" >> $GITHUB_STEP_SUMMARY
             echo "" >> $GITHUB_STEP_SUMMARY
             echo "You can download the debug APK directly from the release Assets section above." >> $GITHUB_STEP_SUMMARY
